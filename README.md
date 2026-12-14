@@ -156,10 +156,15 @@ Customer_Analytics_project/
 ├── Python/
 │   └── RFM_Analysis.ipynb
 │
-├── PowerBI/
+├── Power BI/
 │   ├── Customer_Analysis.pbix
 │   ├── Customer_Analysis.pdf
-│
+|
+├── Screenshots/
+│   ├── Home.png
+│   ├── Business_Overview.png
+│   └── RFM_Analysis.png
+|
 └── README.md
 ```
 
